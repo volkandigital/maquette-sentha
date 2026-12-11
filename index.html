@@ -252,6 +252,7 @@ a{color:inherit}
 <section class="band" data-page="salon" id="avantapres" hidden><div class="wrap">
   <h2>Avant <span class="neon">/</span> après</h2><p class="lead">Fais glisser pour voir la différence.</p>
   <div class="ba" id="ba"></div>
+  <p class="lead" style="font-size:13px">Photos d'exemple, remplacées prochainement par les vraies coupes du salon.</p>
 </div></section>
 <section class="band team" data-page="salon"><div class="wrap">
   <div>
@@ -396,8 +397,8 @@ document.getElementById('prev').onclick=()=>step(-1);document.getElementById('ne
 g.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 
 /* ---------- À compléter avec le salon ---------- */
-const VIDEO="";   /* ex. "hero.mp4" : vidéo courte, sans son, affichée à la place de la photo d'accueil */
-const PAIRS=[];   /* ex. [["avant1.jpg","apres1.jpg"]] : photos avant / après prises sous le même angle */
+const VIDEO="hero.mp4";   /* ex. "hero.mp4" : vidéo courte, sans son, affichée à la place de la photo d'accueil */
+const PAIRS=[["avant-coupe.jpg","coupe.jpg"],["avant-barbier.jpg","barbier.jpg"]];   /* ex. [["avant1.jpg","apres1.jpg"]] : photos avant / après prises sous le même angle */
 const TEAM=[
  {n:"Sentha",r:"Fondateur & barbier",photo:"sentha.jpg",spec:""},
  {n:"Zak",r:"Barbier",photo:"",spec:""},
